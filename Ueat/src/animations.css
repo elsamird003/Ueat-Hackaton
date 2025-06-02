@@ -1,0 +1,771 @@
+/* Modern animations and transitions */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+/* Modern card styling with animations */
+.recipe-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.2);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.recipe-card img:hover {
+  transform: scale(1.02);
+}
+
+/* Modern form styling */
+.search-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  animation: slideIn 0.5s ease-out;
+}
+
+.search-form input {
+  width: 90%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.search-form input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: #ea0000;
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.2);
+}
+
+.search-form button {
+  background: linear-gradient(45deg, #e80000, #8587ab);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 8px;
+}
+
+.search-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(100, 108, 255, 0.3);
+}
+
+/* Loading animation */
+.loading-skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite linear;
+  border-radius: 8px;
+  height: 200px;
+}
+
+/* Recipe title animation */
+.recipe-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1rem 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.recipe-title:hover {
+  color: #e61b00;
+}
+
+/* Match percentage badge */
+.match-badge {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin: 8px 0;
+  animation: pulse 2s infinite;
+}
+
+/* Ingredients list styling */
+.ingredients-list {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.ingredients-list h5 {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .recipe-card {
+    margin: 10px;
+  }
+  
+  .search-form {
+    padding: 1rem;
+  }
+  
+  .search-form button {
+    width: 100%;
+    margin: 8px 0;
+  }
+}
+
+/* Additional modern styles */
+.recipe-finder-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.ingredients-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.ingredient-tag {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  transition: all 0.3s ease;
+}
+
+.ingredient-tag:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.search-button {
+  background: linear-gradient(45deg, #646cff, #535bf2);
+  flex: 2;
+}
+
+.display-button {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  flex: 1;
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-left-color: #646cff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error-message {
+  color: #ff4d4d;
+  background: rgba(255, 77, 77, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.no-results {
+  color: #ffa726;
+  background: rgba(255, 167, 38, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.selected-recipe {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 2rem 0;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.selected-recipe-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.selected-recipe-image:hover {
+  transform: scale(1.02);
+}
+
+.ingredients-title {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  margin: 1rem 0 0.5rem 0;
+  font-weight: 500;
+}
+
+/* Dark mode optimizations */
+@media (prefers-color-scheme: dark) {
+  .recipe-card {
+    background: rgba(255, 255, 255, 0.05);
+  }
+  
+  .search-form input {
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.9);
+  }
+  
+  .ingredient-tag {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Light mode optimizations */
+@media (prefers-color-scheme: light) {
+  .recipe-card {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .search-form input {
+    background: rgba(255, 255, 255, 0.9);
+    color: #213547;
+  }
+  
+  .ingredient-tag {
+    background: rgba(0, 0, 0, 0.05);
+    color: #213547;
+  }
+  
+  .recipe-title {
+    color: #213547;
+  }
+  
+  .ingredients-title {
+    color: #213547;
+  }
+  
+  .search-form input::placeholder {
+    color: rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* Recipe Details Styling */
+.recipe-details {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 2rem 0;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.recipe-header {
+  margin-bottom: 2rem;
+}
+
+.recipe-title-large {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: inherit;
+}
+
+.recipe-metadata {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+.metadata-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.metadata-label {
+  font-weight: 600;
+  color: #e61b00;
+  min-width: 120px;
+}
+
+.metadata-value {
+  color: inherit;
+}
+
+.recipe-ingredients {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.ingredients-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: inherit;
+}
+
+.ingredients-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.ingredient-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.ingredient-item:hover {
+  transform: translateX(5px);
+}
+
+.recipe-steps {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+}
+
+.steps-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: inherit;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid rgba(230, 27, 0, 0.2);
+}
+
+.steps-list {
+  list-style: none;
+  padding: 0;
+  counter-reset: step-counter;
+}
+
+.step-item {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  position: relative;
+  counter-increment: step-counter;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.step-item:hover {
+  transform: translateX(5px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.step-item::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: -1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #e61b00;
+  color: white;
+  font-weight: bold;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(230, 27, 0, 0.3);
+}
+
+.step-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Light mode adjustments */
+@media (prefers-color-scheme: light) {
+  .recipe-details,
+  .recipe-metadata,
+  .recipe-ingredients,
+  .recipe-steps,
+  .ingredient-item,
+  .step-item {
+    background: rgba(0, 0, 0, 0.03);
+  }
+  
+  .metadata-label {
+    color: #e61b00;
+  }
+  
+  .step-item::before {
+    background: #e61b00;
+  }
+  
+  .step-item {
+    background: rgba(0, 0, 0, 0.03);
+  }
+  
+  .step-item:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+  
+  .steps-title {
+    border-bottom-color: rgba(230, 27, 0, 0.1);
+  }
+}
+
+/* Interactive Elements */
+.recipe-section {
+  position: relative;
+  margin-bottom: 2rem;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.section-header:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-icon {
+  transition: transform 0.3s ease;
+}
+
+.section-header.collapsed .section-icon {
+  transform: rotate(-90deg);
+}
+
+.section-content {
+  max-height: 2000px;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in-out, opacity 0.3s ease;
+  opacity: 1;
+}
+
+.section-content.collapsed {
+  max-height: 0;
+  opacity: 0;
+}
+
+/* Interactive Ingredients */
+.ingredient-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.ingredient-checkbox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e61b00;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.ingredient-checkbox:checked {
+  background: #e61b00;
+}
+
+.ingredient-checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  color: white;
+  font-size: 14px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ingredient-item.checked {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* Interactive Steps */
+.step-item {
+  position: relative;
+  padding-left: 3rem;
+  cursor: pointer;
+}
+
+.step-item::before {
+  left: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.step-item:hover::before {
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 4px 12px rgba(230, 27, 0, 0.4);
+}
+
+.step-item.active {
+  background: rgba(230, 27, 0, 0.1);
+}
+
+.step-item.completed::after {
+  content: '✓';
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4CAF50;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Timer Button */
+.timer-button {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #e61b00;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  opacity: 0;
+}
+
+.step-item:hover .timer-button {
+  opacity: 1;
+}
+
+.timer-button:hover {
+  background: #ff2d00;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.timer-button.active {
+  background: #4CAF50;
+}
+
+/* Print Recipe Button */
+.print-recipe {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: #e61b00;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 15px rgba(230, 27, 0, 0.3);
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.print-recipe:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(230, 27, 0, 0.4);
+}
+
+/* Timer Modal */
+.timer-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.95);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.timer-display {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #e61b00;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 1rem;
+}
+
+.timer-button {
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.timer-start {
+  background: #4CAF50;
+  color: white;
+}
+
+.timer-reset {
+  background: #e61b00;
+  color: white;
+}
+
+/* Light mode adjustments */
+@media (prefers-color-scheme: light) {
+  .section-header {
+    background: rgba(0, 0, 0, 0.03);
+  }
+  
+  .section-header:hover {
+    background: rgba(0, 0, 0, 0.05);
+  }
+  
+  .timer-modal {
+    background: white;
+  }
+  
+  .ingredient-item {
+    background: rgba(0, 0, 0, 0.03);
+  }
+  
+  .step-item.active {
+    background: rgba(230, 27, 0, 0.05);
+  }
+} 
